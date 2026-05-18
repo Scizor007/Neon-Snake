@@ -1,0 +1,8 @@
+{
+  "name": "Neon Snake Player",
+  "description": "A retro neon snake game paired with a synthwave music player experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
